@@ -1,0 +1,111 @@
+:root {
+    --bg-color: #d3d3d3;
+    --card-bg: #ffffff;
+    --primary-green: #2d6a4f;
+    --primary-blue: #0077b6;
+    --primary-red: #d90429;
+    --text-dark: #2b2d42;
+    --text-muted: #8d99ae;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+    background-color: var(--bg-color);
+    /* Required background color */
+    font-family: 'Lexend', sans-serif;
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+}
+
+h3 {
+    color: green !important;
+    /* Required default color */
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: var(--transition);
+}
+
+.blue-heading {
+    color: blue !important;
+    /* Required blue class */
+}
+
+#red-heading {
+    color: red !important;
+    /* Required red ID */
+}
+
+h4 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin-bottom: 5px;
+}
+
+h5 {
+    font-size: 1rem;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.abc-card {
+    background: var(--card-bg);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    transition: var(--transition);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.abc-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+img {
+    width: 100px;
+    /* Consistent width */
+    height: 100px;
+    /* Consistent height */
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 10px 0;
+    transition: var(--transition);
+}
+
+.abc-card:hover img {
+    transform: scale(1.1);
+}
+
+.pointer {
+    cursor: pointer;
+}
+
+.pointer:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom Grid for 9 items in a row on large screens */
+@media (min-width: 1200px) {
+    .row-cols-lg-9>* {
+        flex: 0 0 auto;
+        width: 11.11111111%;
+    }
+
+    .row-cols-lg-8>* {
+        flex: 0 0 auto;
+        width: 12.5%;
+    }
+}
+
+hr {
+    border-top: 2px solid var(--text-muted);
+    opacity: 0.2;
+}
